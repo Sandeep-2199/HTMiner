@@ -1,0 +1,33 @@
+
+********************** MSNBC**********************
+loading instances...
+Original number of items: 17 Reduced to: 13
+13 13 989818
+13 169 624383
+13 2197 470769
+13 28561 373229
+13 371293 303139
+231532 141697
+183101 120038
+144483 102376
+114602 88195
+92564 76272
+75388 66309
+62227 57811
+51625 50751
+43509 44686
+M is: 14795 Mlim is: 11 ulim is: 5 original mlim is: 4 guess is: 5
+
+Preprocess done in 0.4194 seconds
+
+
+MDD Database built in 0.619866 seconds
+
+Found 981468 sequence, with max line len 14795, and 13 items, and 0 enteries
+Total Trie nodes: 411528 Total CTree nodes: 45686 Total VTree nodes: 23603
+Mining Complete
+
+Found a total of 13 patterns
+
+Total CPU time 1.22647 seconds
+

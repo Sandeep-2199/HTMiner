@@ -1,0 +1,32 @@
+
+********************** kosarak**********************
+loading instances...
+Original number of items: 41270 Reduced to: 156
+156 156 990002
+156 24336 837206
+155 3772080 638834
+707001 130205
+519009 119825
+354036 110994
+241955 103159
+175035 96344
+135975 90266
+111277 84852
+94223 79905
+81177 75462
+70674 71453
+M is: 2498 Mlim is: 10 ulim is: 10 original mlim is: 2 guess is: 2
+
+Preprocess done in 0.624128 seconds
+
+
+MDD Database built in 0.975133 seconds
+
+Found 931167 sequence, with max line len 145, and 156 items, and 0 enteries
+Total Trie nodes: 608960 Total CTree nodes: 47199 Total VTree nodes: 465
+Mining Complete
+
+Found a total of 1462 patterns
+
+Total CPU time 3.18047 seconds
+

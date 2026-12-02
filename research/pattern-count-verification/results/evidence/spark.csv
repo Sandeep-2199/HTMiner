@@ -1,0 +1,6 @@
+dataset,minimum_support,total,singletons,multi_event
+MSNBC,0.05,26,13,13
+MSNBC,0.01,270,16,254
+MSNBC,0.005,844,16,828
+kosarak,0.01,383,54,329
+kosarak,0.005,1618,156,1462

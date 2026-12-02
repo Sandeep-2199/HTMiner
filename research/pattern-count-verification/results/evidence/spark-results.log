@@ -1,0 +1,5 @@
+RESULT MSNBC 0.05 Row(all_patterns=26, singles=13, longer=13)
+RESULT MSNBC 0.01 Row(all_patterns=270, singles=16, longer=254)
+RESULT MSNBC 0.005 Row(all_patterns=844, singles=16, longer=828)
+RESULT kosarak 0.01 Row(all_patterns=383, singles=54, longer=329)
+RESULT kosarak 0.005 Row(all_patterns=1618, singles=156, longer=1462)

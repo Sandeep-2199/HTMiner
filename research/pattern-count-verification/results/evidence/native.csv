@@ -1,0 +1,7 @@
+dataset,minimum_support,patterns
+MSNBC,0.05,13
+MSNBC,0.01,254
+MSNBC,0.005,828
+kosarak,0.01,329
+kosarak,0.005,1462
+kosarak,0.001,758141
