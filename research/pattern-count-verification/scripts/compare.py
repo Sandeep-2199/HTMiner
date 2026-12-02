@@ -32,15 +32,20 @@ def main():
         ds, support = key
         counts = {model: int(saved[(*key, model)]["patterns"]) for model in MODELS}
         counts["native_HTMiner"] = int(native[key]["patterns"])
+        row = dict(dataset=ds, minimum_support=support, **counts)
+        if key not in spark:
+            rows.append(dict(**row, spark_total=None, spark_singletons=None, spark_multi_event=None,
+                             count_agreement="Spark pending", paper_table_3=PAPER.get(key, "")))
+            continue
         total, singles, longer = (int(spark[key][field]) for field in ["total", "singletons", "multi_event"])
         if singles + longer != total:
             raise ValueError(f"Spark counts do not add up for {key}")
         status = "Match" if all(v == longer for v in counts.values()) else "Mismatch"
-        rows.append(dict(dataset=ds, minimum_support=support, **counts, spark_total=total,
+        rows.append(dict(**row, spark_total=total,
                          spark_singletons=singles, spark_multi_event=longer, count_agreement=status,
                          paper_table_3=PAPER.get(key, "")))
     with args.output.open("w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=list(rows[0]))
+        writer = csv.DictWriter(handle, fieldnames=list(rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
 

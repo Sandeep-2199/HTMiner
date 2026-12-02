@@ -57,3 +57,7 @@ INPUT FILE<br/>
 OUTPUT FILE<br/>
     Ouput file, if either -out file or out+file commanda RE used, gives rows of patterns with associated frequency. Frequency of a pattern is the number of sequences 
     in the input database that contain that pattern and satisfy all defined constraints on their associated attribute values.
+
+## Reproducing the MSNBC and Kosarak count comparison
+
+The [verification project](research/pattern-count-verification/README.md) contains an executed notebook, model-by-model results, raw run evidence, and scripts for reproducing the comparison.

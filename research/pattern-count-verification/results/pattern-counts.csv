@@ -1,0 +1,7 @@
+dataset,minimum_support,HTMiner,BTMiner,PrefixProjection,LargeHTMiner,LargeBTMiner,LargePrefixProjection,native_HTMiner,spark_total,spark_singletons,spark_multi_event,count_agreement,paper_table_3
+MSNBC,0.05,13,13,13,13,13,13,13,26,13,13,Match,
+MSNBC,0.01,254,254,254,254,254,254,254,270,16,254,Match,254
+MSNBC,0.005,828,828,828,828,828,828,828,844,16,828,Match,
+kosarak,0.01,329,329,329,329,329,329,329,383,54,329,Match,329
+kosarak,0.005,1462,1462,1462,1462,1462,1462,1462,1618,156,1462,Match,1462
+kosarak,0.001,758141,758141,758141,758141,758141,758141,758141,,,,Spark pending,758141
