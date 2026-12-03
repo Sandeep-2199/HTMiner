@@ -60,4 +60,4 @@ OUTPUT FILE<br/>
 
 ## Reproducing the MSNBC and Kosarak count comparison
 
-The [verification project](research/pattern-count-verification/README.md) contains an executed notebook, model-by-model results, raw run evidence, and scripts for reproducing the comparison.
+The [verification project](research/sequential-pattern-mining-verification/README.md) contains an executed notebook, model-by-model results, raw run evidence, and scripts for reproducing the comparison.
